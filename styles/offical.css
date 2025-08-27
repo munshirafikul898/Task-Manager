@@ -1,0 +1,22 @@
+body {
+    padding-top: 60px;
+    background-image:
+        radial-gradient(125% 125% at 50% 90%, #ffffff 40%, #f59e0b 100%)
+}
+
+img {
+    width: 40px;
+    height: 30px;
+     margin-left: 20px;
+}
+.card-item {
+  display: flex;
+  gap: 20px; 
+  flex-direction: column;
+}
+.card-heading{
+    text-align: center;
+    font-weight: bold;
+    font-size: x-large;
+    text-decoration: underline;
+}

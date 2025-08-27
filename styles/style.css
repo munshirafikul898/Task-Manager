@@ -1,0 +1,34 @@
+
+body{
+    padding-top: 60px;
+}
+.title-heading{
+    font-weight: bold;
+    font-size: xx-large;
+    margin-top: 30px;
+    position: relative;
+    text-align: center;
+}
+.carousel-item{
+    height: 500px;
+    margin-top: 30px;
+}
+img{
+   width: 40px;
+   height: 30px;
+   margin-left: 20px;
+}
+@media screen and (min-width: 360px) and (max-width: 764px){
+    .carousel-caption{
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+         justify-content: center;
+    }
+    .carousel-caption.text-end {
+    text-align: center !important;
+  }
+  .carousel-caption.text-start {
+    text-align: center !important; 
+}
+}
